@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Inicio</a>
+
+    <div class="dropdown">
+        <button class="dropbtn">Servicios ▾</button>
+        <div class="dropdown-content">
+            <a href="atencion.html">Atención</a>
+            <a href="recreacion.html">Recreación</a>
+            <a href="nutricion.html">Nutrición</a>
+            <a href="rehabilitacion.html">Rehabilitación</a>
+            <a href="salud.html">Salud</a>
+        </div>
+    </div>
+
+    <a href="servicios.html">Servicios</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="hero" style="background-image:url('img/contacto.jpg')">
+    Contáctanos
+</div>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Información de contacto</h2>
+        <p>Estamos disponibles para ayudarte con cualquier servicio para el adulto mayor.</p>
+
+        <ul>
+            <li>Teléfono: +506 1234-8765</li>
+            <li>Correo: contacto@servicios.com</li>
+            <li>Redes Sociales: @servicioadultomayor</li>
+            <li>Ubicación: Costa Rica</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Envíanos un mensaje</h2>
+
+        <form>
+            <input type="text" placeholder="Nombre" style="width:100%; padding:10px; margin-bottom:10px;">
+            <input type="email" placeholder="Correo" style="width:100%; padding:10px; margin-bottom:10px;">
+            <textarea placeholder="Mensaje" style="width:100%; padding:10px; margin-bottom:10px;"></textarea>
+
+            <button type="button" class="btn btn-azul" onclick="enviarMensaje()">Enviar</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Mi Web App
+</footer>
+
+<script>
+function enviarMensaje() {
+
+    // Notificación simple del navegador
+    alert("Mensaje enviado correctamente");
+
+    // Recargar la página para limpiar el formulario
+    location.reload();
+}
+</script>
+
+</body>
+</html>

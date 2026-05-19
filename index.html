@@ -3,42 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Servicios Adulto Mayor</title>
+    <title>Mi Web App</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-    <h1>Servicios para el Adulto Mayor</h1>
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="index.html">Inicio</a>
 
-    <nav>
-        <ul class="menu">
-            <li><a onclick="mostrarInicio()">Inicio</a></li>
+    <div class="dropdown">
+        <button class="dropbtn">Servicios ▾</button>
 
-            <li class="submenu">
-    <a>Servicios ▼</a>
-    <ul class="submenu-items">
-        <li><a onclick="mostrarServicio('salud')">Salud</a></li>
-        <li><a onclick="mostrarServicio('recreacion')">Recreación</a></li>
-        <li><a onclick="mostrarServicio('rehabilitacion')">Rehabilitación</a></li>
-        <li><a onclick="mostrarServicio('seguridad')">Seguridad</a></li>
-        <li><a onclick="mostrarServicio('atencion')">Atención emocional</a></li>
-        <li><a onclick="mostrarServicio('nutricion')">Nutrición</a></li>
-    </ul>
-</li>
+        <div class="dropdown-content">
+            <a href="atencion.html">Atención</a>
+            <a href="recreacion.html">Recreación</a>
+            <a href="nutricion.html">Nutrición</a>
+            <a href="rehabilitacion.html">Rehabilitación</a>
+            <a href="salud.html">Salud</a>
+            <a href="seguridad.html">Seguridad</a>
+        </div>
+    </div>
 
-            <li><a onclick="mostrarContacto()">Contacto</a></li>
-        </ul>
-    </nav>
-</header>
+    <a href="servicios.html">Servicios</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
 
-<section id="contenido"></section>
+<!-- HERO -->
+<div class="hero" style="background-image: url('hogardeancianos.jpg');">
+    Hogar de Larga Instancia
+    <br>
+    <span style="font-size: 1.2rem; font-weight: normal;">
+        Servicios Adulto Mayor
+    </span>
+</div>
 
+<!-- CONTENIDO -->
+<div class="container">
+
+    <div class="card">
+        <h2>¿Qué es este sistema?</h2>
+        <p>
+            Plataforma diseñada para gestionar servicios de atención integral,
+            incluyendo salud, nutrición, recreación, rehabilitación y apoyo personalizado.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Accesos rápidos</h2>
+        <p>Explora los servicios disponibles o revisa la lista completa.</p>
+
+        <a class="btn btn-azul" href="servicios.html">Ver servicios</a>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
 <footer>
-    <p>&copy; 2024 Hogar de Atención al Adulto Mayor - Todos los derechos reservados</p>
-    <p>Tel: 8888-8888 | Correo: contacto@hogarcanas.com</p>
+    © 2026 Mi Web App
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>

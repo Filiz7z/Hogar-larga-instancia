@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios</title>
+
+    <!-- ⚠️ tu archivo CSS correcto -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <a href="index.html">Inicio</a>
+
+    <div class="dropdown">
+        <button class="dropbtn">Servicios ▾</button>
+
+        <div class="dropdown-content">
+            <a href="atencion.html">Atención</a>
+            <a href="recreacion.html">Recreación</a>
+            <a href="nutricion.html">Nutrición</a>
+            <a href="rehabilitacion.html">Rehabilitación</a>
+            <a href="salud.html">Salud</a>
+        </div>
+    </div>
+
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero" style="background-image:url('img/portada.jpg')">
+    Nuestros Servicios
+</div>
+
+<!-- CONTENEDOR -->
+<div class="container" id="contenedor"></div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Mi Web App
+</footer>
+
+<!-- JS: CARGA DESDE JSON -->
+<script>
+fetch('servicios.json')
+    .then(res => res.json())
+    .then(data => {
+
+        const contenedor = document.getElementById("contenedor");
+
+        data.forEach(servicio => {
+
+            const id = servicio.titulo.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+            const card = document.createElement("div");
+            card.classList.add("card");
+            card.id = id;
+
+            card.innerHTML = `
+                <img src="${servicio.imagen}" style="width:100%; border-radius:10px; margin-bottom:10px;">
+
+                <h2>${servicio.titulo}</h2>
+
+                <p>${servicio.descripcion}</p>
+
+                <h3>Incluye:</h3>
+                <ul>
+                    ${servicio.incluye.map(item => `<li>${item}</li>`).join("")}
+                </ul>
+            `;
+
+            contenedor.appendChild(card);
+        });
+
+    })
+    .catch(error => {
+        console.error("Error cargando servicios:", error);
+    });
+</script>
+
+</body>
+</html>

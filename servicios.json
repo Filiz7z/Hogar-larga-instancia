@@ -1,50 +1,68 @@
 [
-    {
-        "id": 1,
-        "nombre": "Atención Médica",
-        "categoria": "Salud",
-        "descripcion": "Revisión médica diaria, control de medicamentos y valoración continua.",
-        "responsable": "Dra. María Gómez",
-        "imagen": "salud.jpg"
-    },
-    {
-        "id": 2,
-        "nombre": "Terapia Física",
-        "categoria": "Rehabilitación",
-        "descripcion": "Sesiones de movilidad, estiramientos y recuperación muscular.",
-        "responsable": "Lic. Andrés Solís",
-        "imagen": "rehabilitación.webp"
-    },
-    {
-        "id": 3,
-        "nombre": "Alimentación Balanceada",
-        "categoria": "Nutrición",
-        "descripcion": "Plan de alimentación supervisado por nutricionista.",
-        "responsable": "Lic. Sofía Campos",
-        "imagen": "nutricion.jpg"
-    },
-    {
-        "id": 4,
-        "nombre": "Actividades Recreativas",
-        "categoria": "Recreación",
-        "descripcion": "Juegos, música, baile, pintura y talleres.",
-        "responsable": "Profa. Elena Fonseca",
-        "imagen": "recreación.jpeg"
-    },
-    {
-        "id": 5,
-        "nombre": "Apoyo Psicológico",
-        "categoria": "Atención emocional",
-        "descripcion": "Charlas, terapias grupales y acompañamiento emocional.",
-        "responsable": "Psic. Daniel Rojas",
-        "imagen": "atencion.webp"
-    },
-    {
-        "id": 6,
-        "nombre": "Seguridad y Vigilancia",
-        "categoria": "Seguridad",
-        "descripcion": "Supervisión 24/7, control de accesos y apoyo en emergencias.",
-        "responsable": "Sr. Alberto Pérez",
-        "imagen": "seguridad.jpg"
-    }
+  {
+    "titulo": "Salud",
+    "imagen": "salud.jpg",
+    "descripcion": "Control médico y prevención de enfermedades en adultos mayores.",
+    "incluye": [
+      "Chequeos médicos",
+      "Control de signos vitales",
+      "Prevención de enfermedades",
+      "Seguimiento de salud"
+    ]
+  },
+  {
+    "titulo": "Nutrición",
+    "imagen": "nutricion.jpg",
+    "descripcion": "Planes alimenticios saludables adaptados a las necesidades del adulto mayor.",
+    "incluye": [
+      "Dietas personalizadas",
+      "Control nutricional",
+      "Recomendaciones alimenticias",
+      "Supervisión de alimentación"
+    ]
+  },
+  {
+    "titulo": "Seguridad",
+    "imagen": "seguridad.jpg",
+    "descripcion": "Protección integral del adulto mayor en su entorno diario.",
+    "incluye": [
+      "Prevención de caídas",
+      "Supervisión constante",
+      "Apoyo en emergencias",
+      "Control de acceso a personas"
+    ]
+  },
+  {
+    "titulo": "Recreación",
+    "imagen": "recreación.jpeg",
+    "descripcion": "Actividades recreativas para mejorar el bienestar emocional y social.",
+    "incluye": [
+      "Juegos de mesa",
+      "Actividades grupales",
+      "Talleres recreativos",
+      "Ejercicios ligeros"
+    ]
+  },
+  {
+    "titulo": "Atención",
+    "imagen": "atencion.webp",
+    "descripcion": "Acompañamiento diario y apoyo en actividades básicas del adulto mayor.",
+    "incluye": [
+      "Acompañamiento constante",
+      "Apoyo en higiene personal",
+      "Ayuda en movilidad",
+      "Supervisión diaria"
+    ]
+  },
+  {
+    "titulo": "Rehabilitación",
+    "imagen": "rehabilitación.webp",
+    "descripcion": "Terapias físicas para mejorar movilidad, fuerza e independencia.",
+    "incluye": [
+      "Terapia física",
+      "Ejercicios de movilidad",
+      "Recuperación funcional",
+      "Rehabilitación post-lesión"
+    ]
+  }
 ]
