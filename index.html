@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios Adulto Mayor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Servicios para el Adulto Mayor</h1>
+
+    <nav>
+        <ul class="menu">
+            <li><a onclick="mostrarInicio()">Inicio</a></li>
+
+            <li class="submenu">
+    <a>Servicios ▼</a>
+    <ul class="submenu-items">
+        <li><a onclick="mostrarServicio('salud')">Salud</a></li>
+        <li><a onclick="mostrarServicio('recreacion')">Recreación</a></li>
+        <li><a onclick="mostrarServicio('rehabilitacion')">Rehabilitación</a></li>
+        <li><a onclick="mostrarServicio('seguridad')">Seguridad</a></li>
+        <li><a onclick="mostrarServicio('atencion')">Atención emocional</a></li>
+        <li><a onclick="mostrarServicio('nutricion')">Nutrición</a></li>
+    </ul>
+</li>
+
+            <li><a onclick="mostrarContacto()">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="contenido"></section>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>

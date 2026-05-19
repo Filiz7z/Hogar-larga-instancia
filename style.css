@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef2f7;
+    color: #333;
+}
+
+/* ENCABEZADO */
+header {
+    background: linear-gradient(135deg, #0077cc, #005fa3);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.banner-inicio img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-bottom: 4px solid #005fa3;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+/* MENÚ */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 0;
+    margin-top: 10px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    opacity: 0.7;
+}
+
+/* SUBMENÚ */
+.submenu {
+    position: relative;
+}
+
+.submenu-items {
+    display: none;
+    position: absolute;
+    background: white;
+    list-style: none;
+    padding: 10px 0;
+    width: 200px;
+    border-radius: 10px;
+    margin-top: 5px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.submenu-items li a {
+    display: block;
+    padding: 12px;
+    color: #333;
+}
+
+.submenu-items li a:hover {
+    background: #f0f0f0;
+}
+
+.submenu:hover .submenu-items {
+    display: block;
+}
+
+/* TARJETAS BONITAS */
+.card {
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    width: 90%;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    animation: fadeIn 0.4s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.card h2 {
+    color: #0077cc;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* LISTA DE BENEFICIOS */
+.beneficios {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+.beneficios li {
+    margin-bottom: 8px;
+}
+
+.pie {
+    background: #0077cc;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 14px;
+    border-top: 4px solid #0077cc;
+}
+
+.pie p {
+    margin: 5px 0;
+}
+
+
+@media (max-width: 600px) {
+    .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .submenu-items {
+        position: relative;
+        width: 100%;
+    }
+}

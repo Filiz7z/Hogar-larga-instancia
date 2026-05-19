@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "nombre": "Atención Médica",
+        "categoria": "Salud",
+        "descripcion": "Revisión médica diaria, control de medicamentos y valoración continua.",
+        "responsable": "Dra. María Gómez",
+        "imagen": "salud.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Terapia Física",
+        "categoria": "Rehabilitación",
+        "descripcion": "Sesiones de movilidad, estiramientos y recuperación muscular.",
+        "responsable": "Lic. Andrés Solís",
+        "imagen": "rehabilitación.webp"
+    },
+    {
+        "id": 3,
+        "nombre": "Alimentación Balanceada",
+        "categoria": "Nutrición",
+        "descripcion": "Plan de alimentación supervisado por nutricionista.",
+        "responsable": "Lic. Sofía Campos",
+        "imagen": "nutricion.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Actividades Recreativas",
+        "categoria": "Recreación",
+        "descripcion": "Juegos, música, baile, pintura y talleres.",
+        "responsable": "Profa. Elena Fonseca",
+        "imagen": "recreación.jpeg"
+    },
+    {
+        "id": 5,
+        "nombre": "Apoyo Psicológico",
+        "categoria": "Atención emocional",
+        "descripcion": "Charlas, terapias grupales y acompañamiento emocional.",
+        "responsable": "Psic. Daniel Rojas",
+        "imagen": "atencion.webp"
+    },
+    {
+        "id": 6,
+        "nombre": "Seguridad y Vigilancia",
+        "categoria": "Seguridad",
+        "descripcion": "Supervisión 24/7, control de accesos y apoyo en emergencias.",
+        "responsable": "Sr. Alberto Pérez",
+        "imagen": "seguridad.jpg"
+    }
+]
